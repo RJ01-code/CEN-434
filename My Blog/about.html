@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="About MyBlog and the author" />
+  <title>About | MyBlog</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <h1 class="logo">MyBlog</h1>
+
+      <nav class="nav" id="navMenu">
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="menu-toggle" id="menuToggle">&#9776;</div>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section class="about-section container">
+    <h2>About Me</h2>
+    <div class="about-content">
+      <img src="4.jpg" alt="Author Portrait" class="about-img" width="400" height="400" />
+      <div>
+        <p>
+          Hello! I'm <strong>Olaitan John</strong> — a web designer, developer, and storyteller who loves building
+          beautiful, functional websites and sharing knowledge through writing.
+        </p>
+        <p>
+          I started MyBlog in 2021 as a space to explore design, technology, and the creative process. My mission
+          is to make complex concepts simple, practical, and inspiring for others who are learning or growing in tech.
+        </p>
+        <p>
+          Outside of coding, I enjoy photography, coffee, and exploring new cities. I believe design should serve people —
+          and every pixel should have a purpose.
+        </p>
+      </div>
+    </div>
+
+    <div class="about-extra">
+      <h3>What You'll Find Here</h3>
+      <ul>
+        <li>Practical tutorials on design & development</li>
+        <li>Personal reflections and creative inspiration</li>
+        <li>Tips on productivity and remote work</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 MyBlog. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navMenu = document.getElementById('navMenu');
+    menuToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>

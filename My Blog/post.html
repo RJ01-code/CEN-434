@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Single blog post page" />
+  <title>Exploring the Future of Web Design | MyBlog</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <h1 class="logo">MyBlog</h1>
+
+      <nav class="nav" id="navMenu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="menu-toggle" id="menuToggle">&#9776;</div>
+    </div>
+  </header>
+
+  <!-- Post Section -->
+  <main class="container post-page">
+    <article class="full-post">
+      <h1 class="post-title">Exploring the Future of Web Design</h1>
+      <p class="post-meta">By <span>Olaitan John</span> | Oct 24, 2025</p>
+
+       <!-- <img src="" alt="Post Banner" class="post-banner" width="1000" height="500" />  -->
+
+      <div class="post-body">
+        <p>
+          The digital world evolves constantly — and web design stands at the heart of that transformation.
+          From artificial intelligence to immersive 3D environments, we’re entering a new era of creativity online.
+        </p>
+
+        <h2>1. The Rise of AI-Driven Design</h2>
+        <p>
+          Designers now collaborate with AI tools to generate color palettes, layouts, and even full interfaces. 
+          But human creativity remains key — AI enhances our ideas, not replaces them.
+        </p>
+
+        <img src="" alt="AI Design Example" class="inline-img" width="800" height="400" />
+
+        <h2>2. Emotionally Intelligent Interfaces</h2>
+        <p>
+          Websites are becoming more personal and emotionally aware. Through animations, tone, and interaction,
+          they respond in ways that feel human.
+        </p>
+
+        <blockquote>
+          “Design is not just what it looks like and feels like. Design is how it works.” — Steve Jobs
+        </blockquote>
+
+        <h2>3. Sustainable Web Design</h2>
+        <p>
+          Performance and sustainability matter. Lean, optimized websites use less energy, load faster, and
+          deliver better experiences — for everyone.
+        </p>
+
+        <p>
+          The future of web design isn’t about flashy visuals — it’s about meaningful, inclusive, and sustainable
+          experiences that adapt to people’s needs.
+        </p>
+      </div>
+    </article>
+
+    <div class="back-home">
+      <a href="index.html" class="btn">← Back to Home</a>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 MyBlog. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navMenu = document.getElementById('navMenu');
+    menuToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>

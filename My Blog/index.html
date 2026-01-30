@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A modern personal blog homepage" />
+  <title>Home | MyBlog</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <h1 class="logo">MyBlog</h1>
+
+      <nav class="nav" id="navMenu">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <!-- Mobile menu toggle -->
+      <div class="menu-toggle" id="menuToggle">&#9776;</div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <h2>Welcome to My Blog</h2>
+        <p>Stories, tutorials, and insights on web design, tech, and creativity.</p>
+      </div>
+     <!--  <img src="1.jpg" alt="Hero Banner" class="hero-img" width="1200" height="500" />  -->
+    </div>
+  </section>
+
+  <!-- Blog Posts -->
+  <main class="container blog">
+    <article class="post">
+      <!--<img src="" alt="Post Thumbnail" class="post-img" width="800" height="400" /> -->
+      <div class="post-content">
+        <h2 class="post-title">Exploring the Future of Web Design</h2>
+        <p class="post-meta">By <span>Olaitan John  </span> | Oct 24, 2025</p>
+        <p class="post-excerpt">
+          The web is evolving faster than ever. From AI-driven personalization to immersive user experiences,
+          discover what’s next for digital design.
+        </p>
+        <a href="post.html" class="btn">Read More</a>
+      </div>
+    </article>
+
+    <article class="post">
+      <!-- <img src="" alt="Post Thumbnail" class="post-img" width="800" height="400" /> -->
+      <div class="post-content">
+        <h2 class="post-title">Minimalist Design: Less but Better</h2>
+        <p class="post-meta">By <span>Olaitan John</span> | Oct 15, 2025</p>
+        <p class="post-excerpt">
+          Simplicity is powerful. Learn how minimalist design can improve focus, enhance usability, and create
+          timeless digital experiences.
+        </p>
+        <a href="post.html" class="btn">Read More</a>
+      </div>
+    </article>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 MyBlog. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Script for mobile menu -->
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navMenu = document.getElementById('navMenu');
+    menuToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
